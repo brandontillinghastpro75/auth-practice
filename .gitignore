@@ -1,0 +1,10 @@
+# Python virtual envs
+venv/
+.env/
+
+# Local databases and data
+data/
+*.db
+
+# Logs
+*.log
